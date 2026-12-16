@@ -1,61 +1,43 @@
-# E-Commerce App with Employee Dashboard 🛒📊
+<p><a href="https://github.com/harshitha-venkatesh-2204"><img src="https://raw.githubusercontent.com/harshitha-venkatesh-2204/harshitha-venkatesh-2204/main/assets/strip.svg" width="100%" alt="Harshitha Venkatesh"></a></p>
+
+# Handbag store with React and Node.js
+
+<p><img src="https://img.shields.io/badge/Web_app-cfc8e3?style=flat-square" alt="Web app"> <img src="https://img.shields.io/badge/JavaScript-f4e4a6?style=flat-square" alt="JavaScript"> <img src="https://img.shields.io/badge/React-bfe3cb?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/Express-bfe3cb?style=flat-square" alt="Express"> <img src="https://img.shields.io/badge/MySQL-efc6d8?style=flat-square" alt="MySQL"></p>
+
+An online handbag store with a React front end and an Express API on MySQL. Customers and employees sign in separately.
 
 ## Overview
-This project is a comprehensive e-commerce application built using React.js for the frontend and Node.js for the backend. The app features a user-friendly interface that allows customers to browse products and make purchases seamlessly. Additionally, it includes an employee dashboard that provides valuable insights and management capabilities for staff members.
 
-## Features
-- **Customer Functionality**: Users can explore products, add items to their cart, and complete their purchases.
-- **Employee Dashboard**: Staff can access critical analytics, manage inventory, and oversee order fulfillment.
-- **Responsive Design**: The application is optimized for various devices, providing a seamless experience on both desktop and mobile.
+- **Customers** register, sign in, reset a forgotten password, browse products, open a product page, fill a cart and check out.
+- **Employees** sign in to their own dashboard.
+- **The API** handles registration, both sign ins, password reset, the product list and the cart.
 
-## Getting Started 🚀
-To get started with the project, follow the instructions below.
+## Contents
 
-### Prerequisites
-- Node.js and npm installed on your machine.
+| File | Description |
+| --- | --- |
+| `src/components/Main.js` | Routes |
+| `src/components/Customers/` | Customer sign in, registration and dashboard |
+| `src/components/Employee/` | Employee sign in and dashboard |
+| `src/components/Products/` | Home page, product list, product page, cart and checkout |
+| `src/server/index.js` | Express API on port 3001, using the MySQL database `dbms_project` |
+| `public/` | AdminLTE template files and product images |
 
-### Installation
-1. Clone the repository:
-   git clone <repository-url>
-   cd <repository-directory>
-2. Install dependencies for both the frontend and backend:
-   
-   For the frontend:
-   
-   cd client
-   
-   npm install
+## How to run
 
-   
-   For the backend:
-   
-   cd server
-   
-   npm install
-   
-4. Running the App
-   
-   To run the application, follow these steps:
-   
-   Start the backend server:
-   
-   cd server
-   
-   npm start
-   
-   In another terminal, start the frontend:
-   
-   cd client
-   
-   npm start
-   
-   The app should now be running at http://localhost:3000.
+```bash
+npm install
+npm start
+node src/server/index.js
+```
 
-   ### Available Scripts
+Run the last two commands in separate terminals. The site opens at `http://localhost:3000` and calls the API on port 3001.
 
-   In the project directory, you can run the following commands:
+## Notes
 
-   - npm start: Runs the app in development mode. Open http://localhost:3000 to view it in your browser.
-   - npm test: Launches the test runner in interactive watch mode.
-   - npm run build: Builds the app for production to the build folder.
-   - npm run eject: Removes the single build dependency from your project.
+- The API needs a MySQL database called `dbms_project`. Its connection settings sit at the top of `src/server/index.js`.
+- The table definitions are not in the repository, so the tables have to be created to match the queries in that file.
+
+---
+
+<sub>Part of <a href="https://github.com/harshitha-venkatesh-2204">Harshitha Venkatesh's work on GitHub</a>.</sub>
